@@ -65,6 +65,12 @@ flowchart TD
 
 ---
 
+
+
+DEMO 
+
+![Uploading export-1796065543666.gif…]()
+
 ## How to Use
 
 1. Click the **AutoTyper** pill in the bottom-right corner of your screen.
