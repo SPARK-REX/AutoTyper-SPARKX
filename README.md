@@ -69,7 +69,9 @@ flowchart TD
 
 DEMO 
 
-![Uploading export-1796065543666.gif…]()
+<img width="640" height="400" alt="AutoTyper-demo-small" src="https://github.com/user-attachments/assets/a027a33d-dd41-415a-85d3-ca46c23c4907" />
+
+
 
 ## How to Use
 
