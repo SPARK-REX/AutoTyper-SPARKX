@@ -32,8 +32,6 @@ Created by **Akhin ([SPARK-REX](https://github.com/SPARK-REX))** · Current Vers
   - Press **`Esc`** or click the corner widget at any time during countdown or typing to abort immediately.
 - **Built-in GitHub Auto-Updater**:
   - Checks GitHub Releases in the background on launch and offers a 1-click update and restart when a new version is published.
-- **BLA Counter-REA Hardening**:
-  - Release binaries (`AutoTyper.exe` and `AutoTyper.dll`) are stripped of debug symbols and hardened with `bla-agents` against reverse engineering.
 
 ---
 
@@ -64,14 +62,6 @@ flowchart TD
 ```
 
 ---
-
-
-
-DEMO 
-
-<img width="640" height="400" alt="AutoTyper-demo-small" src="https://github.com/user-attachments/assets/a027a33d-dd41-415a-85d3-ca46c23c4907" />
-
-
 
 ## How to Use
 
