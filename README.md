@@ -63,6 +63,11 @@ flowchart TD
 
 ---
 
+DEMO
+
+<img width="640" height="400" alt="AutoTyper-demo-small" src="https://github.com/user-attachments/assets/12a98af8-fdb8-4481-a638-fdf4b09af001" />
+
+
 ## How to Use
 
 1. Click the **AutoTyper** pill in the bottom-right corner of your screen.
